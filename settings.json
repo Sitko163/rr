@@ -1370,6 +1370,10 @@
       "value": "ждун (радио)",
       "isDefault": true
     },
+    {
+      "value": "матка",
+      "isDefault": true
+    },
      {
       "value": "ждун (микрофон)",
       "isDefault": true
