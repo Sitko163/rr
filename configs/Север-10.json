@@ -63,11 +63,11 @@
       "isDefault": true
     },
     {
-      "value": "Roi День",
+      "value": "Roi К10",
       "isDefault": true
     },
     {
-      "value": "Roi Ночь",
+      "value": "Roi К10Т",
       "isDefault": true
     },
     {
@@ -99,11 +99,11 @@
       "isDefault": true
     },
     {
-      "value": "ВТ-40/2",
+      "value": "ПВХ-2",
       "isDefault": true
     },
     {
-      "value": "ВТ-40/2 Ночь",
+      "value": "ПВХ-2Т",
       "isDefault": true
     },
     {
@@ -139,10 +139,6 @@
       "isDefault": true
     },
     {
-      "value": "КВН-42",
-      "isDefault": true
-    },
-    {
       "value": "КВН-42-Т",
       "isDefault": true
     },
@@ -159,11 +155,7 @@
       "isDefault": true
     },
     {
-      "value": "Малыш-т",
-      "isDefault": true
-    },
-    {
-      "value": "Малыш-ц",
+      "value": "Малыш-ЦТ",
       "isDefault": true
     },
     {
@@ -207,23 +199,11 @@
       "isDefault": true
     },
     {
-      "value": "ПВХ-1С",
-      "isDefault": true
-    },
-    {
       "value": "ПВХ-1Т",
       "isDefault": true
     },
     {
       "value": "ПВХ-2",
-      "isDefault": true
-    },
-    {
-      "value": "ПВХ-3",
-      "isDefault": true
-    },
-    {
-      "value": "ПВХ-3Т",
       "isDefault": true
     },
     {
@@ -307,11 +287,11 @@
       "isDefault": true
     },
     {
-      "value": "Утка Д",
+      "value": "Утка 2",
       "isDefault": true
     },
     {
-      "value": "Утка Н",
+      "value": "Утка 2Т",
       "isDefault": true
     },
     {
@@ -388,6 +368,58 @@
     },
     {
       "value": "Утка-3 Воробушек Ночь",
+      "isDefault": true
+    },
+    {
+      "value": "Молния-13 АУЦ",
+      "isDefault": true
+    },
+    {
+      "value": "Молния-13ДТ АУЦ",
+      "isDefault": true
+    },
+    {
+      "value": "П-300 ночь",
+      "isDefault": true
+    },
+    {
+      "value": "Упырь-18Т",
+      "isDefault": true
+    },
+    {
+      "value": "Архангел V2 ночь",
+      "isDefault": true
+    },
+    {
+      "value": "Воган-25",
+      "isDefault": true
+    },
+    {
+      "value": "Скворец-15",
+      "isDefault": true
+    },
+    {
+      "value": "Скворец-15Т",
+      "isDefault": true
+    },
+    {
+      "value": "Жмиль-Ц",
+      "isDefault": true
+    },
+    {
+      "value": "Жмиль-ЦТ",
+      "isDefault": true
+    },
+    {
+      "value": "Фауст-15",
+      "isDefault": true
+    },
+    {
+      "value": "Фауст-15Т",
+      "isDefault": true
+    },
+    {
+      "value": "Архангел V2 день",
       "isDefault": true
     }
   ],
